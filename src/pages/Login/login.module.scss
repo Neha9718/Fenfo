@@ -1,0 +1,125 @@
+@use "../../stylesheet/main" as *;
+.loginPage {
+  overflow: hidden;
+
+  &_left {
+    background-color: $color-bg-primary;
+    height: 100%;
+    img {
+      object-fit: cover;
+      width: 100%;
+    }
+  }
+  &_right {
+    padding-top: 20px;
+    padding-bottom: 30px;
+    @include xxl-min {
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+
+    &_ttl {
+      font-weight: 500;
+      font-size: 18px;
+      margin-bottom: 10px;
+      @include lg-min {
+        font-size: 22px;
+      }
+      @include xxl-min {
+        font-size: 30px;
+      }
+    }
+       &_desc{
+        margin-bottom: 37px;
+    }
+    &_form {
+      position: relative;
+      &_wrap {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+           margin-bottom: 42px;
+        &_checkbox {
+          display: flex;
+          gap: 10px;
+          align-items: center;
+          input {
+            margin: 0;
+            height: auto;
+          }
+        }
+        &_link {
+          text-decoration: none;
+          font-weight: 600;
+          font-size: 17px;
+          color: $color-primary;
+        }
+      }
+      &_btn {
+        button {
+          width: 100%;
+          font-size: 25px;
+          font-weight: 500;
+          margin-bottom: 34px;
+        }
+      }
+
+      &_divider {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 26px;
+        position: relative;
+        text-align: center;
+        margin-bottom: 39px;
+
+        &:after {
+          content: "";
+          position: absolute;
+          top: 12px;
+          left: 0;
+          height: 3px;
+          // width: 200px;
+          width: calc(35% - 20px);
+          background: linear-gradient(90deg, #262626 0%, #d3d3d3 100%);
+        }
+        &:before {
+          content: "";
+          position: absolute;
+          top: 12px;
+          right: 0;
+          height: 3px;
+          width: calc(35% - 20px);
+          background: linear-gradient(90deg, #262626 0%, #d3d3d3 100%);
+        }
+      }
+      &_btnGroup {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 33px;
+
+        button {
+          font-size: 15px;
+          font-weight: 500;
+          padding: 12px 10px;
+          margin-bottom: 10px;
+          @include md-min {
+            margin-bottom: 0;
+            padding: 12px 18px;
+          }
+        }
+      }
+      &_switchToLogin {
+        text-align: center;
+
+        a {
+          text-decoration: none;
+          color: $color-black;
+          font-weight: 400;
+          font-size: 18px;
+        }
+      }
+    }
+  }
+}

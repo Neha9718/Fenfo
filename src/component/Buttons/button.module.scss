@@ -1,0 +1,36 @@
+@use "../../stylesheet/main" as *;
+
+.wrapper {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 14px 30px;
+  border: 1px solid $color-primary;
+  border-radius: 22px;
+   width: 240px;
+  text-decoration: none;
+  // @include lg-min{
+  // width: 226px;
+  // }
+  &.primary {
+    background-color: $color-white;
+    color: $color-primary;
+    border: 1px solid $color-primary;
+        box-shadow: 4px 4px 5px 0px #00000040;
+
+  }
+  &.secondary {
+    background-color: $color-primary;
+    color: #fff;
+    border: 1px solid $color-primary;
+    
+  }
+  &.transparent {
+    background-color: transparent;
+    color: $color-white;
+    border: 1px solid $color-white;
+    font-weight: 400;
+    margin-bottom: 15px;
+  }
+
+}

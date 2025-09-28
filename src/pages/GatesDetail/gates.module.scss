@@ -1,0 +1,268 @@
+@use "../../stylesheet/main" as *;
+
+.gatesDetail {
+  padding: 12px 10px;
+
+  @include md-min {
+    padding: 16px 20px;
+  }
+  @include xxl-min {
+    padding: 34px 40px;
+  }
+
+  &_head {
+    &_searchInput {
+      label {
+        color: $color-primary;
+        font-family: $base-font-family;
+        font-weight: 600;
+        font-size: 18px;
+        margin-bottom: 10px;
+        @include xxl-min {
+          margin-bottom: 39px;
+          font-size: 25px;
+        }
+      }
+      input {
+        border: 0.5px solid #262626;
+        box-shadow: 0px 0px 10px 0px #00000033;
+        height: 40px;
+        width: 200px;
+        @include xxl-min {
+          height: 50px;
+          width: 280px;
+        }
+      }
+    }
+    &_addModal {
+      padding-top: 30px;
+      Button {
+        font-size: 14px;
+        box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.1019607843);
+        border: none !important;
+        display: flex;
+        border-radius: 10px;
+        padding: 10px 20px;
+        align-items: center;
+        gap: 10px;
+        color: #797979 !important;
+        font-weight: 500;
+        width: 180px;
+        @include xxl-min {
+          font-size: 16px;
+          padding: 14px 30px;
+          width: 200px;
+        }
+
+        span {
+          line-height: 0;
+        }
+      }
+    }
+  }
+  &_tableWrapper {
+    width: 100%;
+    margin-bottom: 19px;
+
+    &_table {
+      width: 100%;
+      border-collapse: collapse;
+      thead {
+        display: table;
+        width: 100%;
+        table-layout: fixed;
+        border: 0.5px solid #2b0e0e11;
+        background: #fff;
+        box-shadow: 0px 0px 20px 0px #0000000d;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 12px;
+        @include xxl-min {
+          margin-bottom: 19px;
+        }
+        th {
+          color: $color-primary;
+          font-family: $base-font-family;
+          font-weight: 500;
+          font-size: 14px;
+          padding: 8px 8px;
+          position: sticky;
+          top: 0;
+          z-index: 2;
+          @include lg-min {
+            font-size: 16px;
+            padding: 11px 24px;
+          }
+          @include xxl-min {
+            font-size: 18px;
+            padding: 11px 33px;
+          }
+      
+            &:nth-child(1) {
+              text-align: left;
+            }
+
+            &:nth-child(2) {
+              text-align: center;
+            }
+
+            &:nth-child(3) {
+                display: flex;
+                 justify-content: flex-end;
+                align-items: center;
+            }
+        }
+      }
+      tbody {
+        display: block;
+        max-height: 250px;
+        overflow: auto;
+        width: 100%;
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0px 0px 20px 0px #0000000d;
+        padding: 10px 20px;
+        &::-webkit-scrollbar {
+          display: none;
+        }
+        @include lg-min {
+          max-height: 280px;
+        }
+        @include xxl-min {
+          max-height: 325px;
+        }
+        tr {
+          display: table;
+          width: 100%;
+          table-layout: fixed;
+          border-bottom: 0.5px solid #2b0e0e11;
+
+          td {
+            margin-top: 19px;
+            color: $text-secondary;
+            font-size: 12px;
+            padding: 5px 8px;
+            @include xxl-min {
+              font-size: 16px;
+            }
+            &:nth-child(1) {
+              text-align: left;
+            }
+
+            &:nth-child(2) {
+              text-align: center;
+            }
+
+            &:nth-child(3) {
+                display: flex;
+                 justify-content: flex-end;
+                align-items: center;
+            }
+          }
+        }
+      }
+    }
+    &_editIcon {
+      display: flex;
+      gap: 30px;
+      position: relative;
+
+      span {
+        display: block;
+        position: relative;
+        padding: 0 12px;
+
+        &::after {
+          content: "";
+          position: absolute;
+          top: -4px;
+          left: 0;
+          width: 1px;
+          margin-left: -16px;
+          height: 37px;
+          background: #2626261c;
+        }
+        &:first-child::after {
+          display: none;
+        }
+      }
+    }
+  }
+}
+
+.nameWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  span {
+    img {
+      border-radius: 5px;
+      height: 30px;
+      width: 30px;
+    }
+  }
+}
+
+.form {
+  &__formgroup {
+    &__grpWrap {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    &_textArea {
+      position: relative;
+      border: 0.5px solid #a8a8a8;
+      border-radius: 22px;
+      z-index: 1;
+
+      input[type="file"] {
+        height: 215px;
+        width: 100%;
+        opacity: 0;
+      }
+
+      &_uploadIcon {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: -1;
+      }
+    }
+    label {
+      font-family: "Mona Sans", sans-serif;
+      font-weight: 500;
+      font-size: 20px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+
+      img {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+      }
+    }
+    &__fenceSizeWrapper {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      &__multiplyIcon {
+        font-size: 18px;
+        font-weight: 500;
+        padding-bottom: 21px;
+      }
+    }
+    &__btnGroup {
+      display: flex;
+      gap: 10px;
+    }
+  }
+}

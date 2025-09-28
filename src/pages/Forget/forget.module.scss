@@ -1,0 +1,49 @@
+@use "../../stylesheet/main" as *;
+.forgetPage {
+  overflow: hidden;
+
+  &_left {
+    background-color: $color-bg-primary;
+    height: 100%;
+    img {
+      object-fit: cover;
+      width: 100%;
+    }
+  }
+  &_right {
+    padding-top: 20px;
+    padding-bottom: 30px;
+    @include xxl-min {
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+
+    &_ttl {
+      font-weight: 500;
+      font-size: 18px;
+      margin-bottom: 10px;
+      @include lg-min {
+        font-size: 22px;
+      }
+      @include xxl-min {
+        font-size: 30px;
+      }
+    }
+    &_desc{
+        margin-bottom: 37px;
+    }
+    &_form {
+      
+      &_btn {
+        button {
+          width: 100%;
+          font-size: 25px;
+          font-weight: 500;
+           margin-top: 40px;
+        }
+      }
+
+
+    }
+  }
+}

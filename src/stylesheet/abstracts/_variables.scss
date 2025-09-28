@@ -1,0 +1,23 @@
+
+//Theme Colors
+$color-primary: #262626;
+$color-bg-primary: #F1F1F1;
+$color-secondary: #898989;
+$color-text-secondary: #929292;
+$text-secondary:  #797979;
+$color-white: #fff;
+$color-black: #000;
+$base-font-family:"Mona Sans", sans-serif;
+
+
+// Container width
+// $container-width: 1264px; 
+
+/// Breakpoints map
+/// @prop {String} keys - Keys are identifiers mapped to a given length
+/// @prop {Map} values - Values are actual breakpoints expressed in pixels
+$breakpoints: (
+  'small': 320px,
+  'medium': 768px,
+  'large': 1024px,
+) !default;

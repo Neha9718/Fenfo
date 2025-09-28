@@ -1,0 +1,106 @@
+@use "../../stylesheet/main" as *;
+
+.sidebar {
+  position: relative;
+   padding: 24px 20px 28px 20px;
+  overflow-y: auto;
+  height: 100vh;
+  display: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  @include md-min {
+ padding: 30px 26px 30px 20px
+  }
+  @include lg-min {
+   display: block;
+  }
+
+  @include xxl-min {
+ padding: 50px 47px 50px 20px
+  }
+
+  &__logo {
+    padding-bottom: 21px;
+    margin-bottom: 21px;
+    border-bottom: 0.5px solid;
+    width: 150px;
+    border-image: linear-gradient(90deg, #ffffff0d, #ffffff80, #ffffff0d) 1;
+    @include xl-min {
+      width: auto;
+      padding-bottom: 41px;
+      margin-bottom: 41px;
+    }
+  }
+
+  &__ttl {
+    font-family: $base-font-family;
+    text-transform: uppercase;
+    color: $color-white;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    @include xxl-min {
+      font-size: 20px;
+      margin-bottom: 41px;
+    }
+  }
+  &__menus {
+    padding: 0;
+    margin: 0;
+    li {
+      list-style: none;
+      margin-bottom: 18px;
+      @include xxl-min {
+        margin-bottom: 36px;
+      }
+
+      a {
+        color: $color-text-secondary;
+        text-decoration: none;
+        display: flex;
+        gap: 6px;
+        font-family: $base-font-family;
+        font-weight: 600;
+        font-size: 14px;
+        @include xxl-min {
+          font-size: 20px;
+        }
+      }
+    }
+  }
+  &__btnGroup {
+    padding-top: 30px;
+    @include lg-min {
+      padding-top: 50px;
+    }
+    @include xxl-min {
+      padding-top: 80px;
+    }
+
+    button {
+      width: 140px;
+      border-radius: 10px;
+      @include md-min {
+        width: 180px;
+      }
+      @include xxl-min {
+        width: 240px;
+      }
+    }
+  }
+}
+.active{
+  color: white !important;
+  font-size: 22px;
+}
+.closed {
+  // transform: translateX(-100%);
+display: none;
+}
+
+.open {
+  // transform: translateX(0);
+  left: 0;
+}

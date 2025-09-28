@@ -1,0 +1,65 @@
+@use "../../stylesheet/main" as *;
+
+.modalWrapper {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 100%;
+  width: 100%;
+  background: #0000001f;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &__modalContent {
+    max-width: 965px;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.168);
+    color: #000;
+   padding: 20px 25px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   @include md-min {
+     padding: 15px 20px;
+   }
+   @include xxl-min {
+       padding: 30px 35px;
+   }
+    &_modalHead {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      width: 100%;
+
+      h2 {
+        font-family: "Mona Sans", sans-serif;
+        font-weight: 600;
+        font-size: 16px; 
+        border-bottom: 1.5px solid;
+        border-image: linear-gradient(90deg, #f1f1f1, #495057, #f1f1f1) 1;
+          margin-bottom: 25px;
+        padding-bottom: 23px;
+        width: 100%;
+        @include xl-min{
+            font-size: 22px;
+        }
+      }
+
+      button {
+        border: none;
+        background: none;
+      }
+    }
+
+    &__modalBody {
+      max-height: 60vh;
+      overflow-y: auto;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }}

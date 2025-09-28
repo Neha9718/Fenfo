@@ -1,0 +1,27 @@
+@use "../../stylesheet/main" as *;
+
+.dashboard {
+  background: #262626;
+  position: relative;
+  color: #fff;
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  
+
+  &__wrapper {
+  height: calc(100vh - 70px); 
+  overflow-y: auto;
+  position: relative;
+  width: 100%;
+  margin-top: 20px;
+  margin-right: 20px;
+  border-radius: 22px;
+  background: #f6f6f6;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+ 
+  }
+}

@@ -1,0 +1,47 @@
+@use "../../stylesheet/main" as *;
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 8px;
+  border-bottom: 1.5px solid;
+  border-image: linear-gradient(90deg, #262626, #26262680) 1;
+  @include md-min {
+    padding: 10px 18px;
+  }
+  @include xxl-min {
+    padding: 41px 40px;
+  }
+
+  &_ttl {
+    font-family: $base-font-family;
+    font-weight: 600;
+    font-size: 16px;
+    color: $color-primary;
+    margin-bottom: 0;
+    @include md-min {
+      font-size: 22px;
+    }
+    @include xxl-min {
+      font-size: 25px;
+    }
+  }
+  &_logo {
+    width: 100px;
+    @include md-min {
+      width: 150px;
+    }
+    @include xxl-min {
+      width: auto;
+    }
+  }
+  &_menuIcon {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    width: 34px;
+    height: 34px;
+  }
+}
+

@@ -1,0 +1,30 @@
+@use "../../stylesheet/main" as *;
+
+.card {
+  background: #f6f6f6;
+
+  &__image {
+  }
+  &__textWrap {
+    padding: 11px 15px;
+    &_number {
+      color: $text-secondary;
+      font-size: 20px;
+    }
+    &_title {
+      color: $text-secondary;
+      font-size: 20px;
+       margin: 0;
+    }
+    &_address {
+      color: $text-secondary;
+      font-size: 18px;
+      margin: 0;
+    }
+    &_date {
+      color: $text-secondary;
+      font-size: 18px;
+       margin: 0;
+    }
+  }
+}

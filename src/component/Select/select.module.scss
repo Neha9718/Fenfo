@@ -1,0 +1,30 @@
+@use "../../stylesheet/main" as *;
+.selectWrap{
+   position: relative;
+  select {
+  height: 50px;
+  border-radius: 22px;
+  padding: 10px 10px;
+  display: inline-block;
+  outline: none;
+  background-color: $color-white;
+   border: 0.5px solid #a8a8a8;
+   font-family: $base-font-family;
+   font-size: 16px;
+   width: 100%;
+   color:$color-secondary;
+   margin-bottom: 19px;
+   @include xl-min{
+   font-size: 20px;
+   }
+}
+
+  img{
+    position: absolute;
+    top: 7px;
+    right: 5px;
+    height:35px;
+    width: 35px;
+   }
+
+}

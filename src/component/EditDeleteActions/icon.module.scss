@@ -1,0 +1,26 @@
+@use "../../stylesheet/main" as *;
+   .editIcon {
+          display: flex;
+          gap: 30px;
+          position: relative;
+
+          span {
+            display: block;
+            position: relative;
+            padding: 0 12px;
+
+            &::after {
+              content: "";
+              position: absolute;
+              top: -4px;
+              left: 0;
+              width: 1px;
+              margin-left: -16px;
+              height: 37px;
+              background: #2626261c;
+            }
+            &:first-child::after {
+              display: none;
+            }
+          }
+        }
